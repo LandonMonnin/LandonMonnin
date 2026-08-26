@@ -1,10 +1,10 @@
 # Hi there I am Landon Monnin and currently at Wright State pursuing a Bachelors in IT and CyberSecurity👋
 
-#Some projects i have completed 
-#WordGame (java)
-  Simple word game based off of the New York Times spelling bee game. The user tries to make as many 4 letter or more words to higher their score.
-#Catacomb Crawler (java)
-  A game where you go around a catacomb that the user creates the size. you move around and fight monsters until you reach the bottom left corner of the catacomb and escape. 
+-#Some projects i have completed 
+--#WordGame (java)
+ --- Simple word game based off of the New York Times spelling bee game. The user tries to make as many 4 letter or more words to higher their score.
+--#Catacomb Crawler (java)
+ --- A game where you go around a catacomb that the user creates the size. you move around and fight monsters until you reach the bottom left corner of the catacomb and escape. 
 
 <!--
 **LandonMonnin/LandonMonnin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
