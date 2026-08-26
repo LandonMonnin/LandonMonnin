@@ -1,4 +1,4 @@
-*👋 Hi, I'm Landon Monnin
+👋 Hi, I'm Landon Monnin
 Currently pursuing a B.S. in Information Technology & Cybersecurity at Wright State University.
 
 🧪 Projects I've Completed
